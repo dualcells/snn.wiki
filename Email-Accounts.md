@@ -1,9 +1,10 @@
 # Email Accounts `sys_email_account`
 
-## Dependancies
+## Requirements
 
-- A Gmail account with IMAP access enabled, and
-- An app password for the account.
+- A Gmail account with IMAP access enabled,
+- An app password for the account, and
+- Have read [Create an email account](https://docs.servicenow.com/bundle/washingtondc-platform-administration/page/administer/notification/task/t_ConfigureAnEmailAccount.html)
 
 ## Objective
 
