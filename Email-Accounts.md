@@ -50,7 +50,7 @@ To send and receive email through a ServiceNow personal development instance (PD
     1. If succesful, set *Active* to true and save the record.
 
 > [!WARNING]
-> 1. Update existing *send-ready* `sys_email` records to *send-ignored* to save on the non-dliverable reports to example.com
+> 1. Update existing *send-ready* `sys_email` records to *send-ignored* to save on the non-dliverable reports to *example.com*
 > 1. Deactivate users where their email address contains *example.com*
 >
 > ``` javascript
