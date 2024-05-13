@@ -48,3 +48,15 @@ To send and receive email through a ServiceNow personal development instance (PD
 1. Save the record,
 1. Click Test Connection,
     1. If succesful, set *Active* to true and save the record.
+
+
+> ![WARNING]
+> 1. Update existing *send-ready* `sys_email` records to *send-ignored* to save on the non-dliverable reports to example.com
+> 1. Deactivate users where their email address contains *example.com*
+>
+> ``` javascript
+> var users = new GlideRecord('sys_user');
+> users.addQuery('email', 'ENDSWITH', 'example.com');
+> users.setValue('active', false);
+> users.updateMultiple();
+> ```
