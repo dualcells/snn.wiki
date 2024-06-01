@@ -25,3 +25,22 @@ ref_ac_columns=email;company;company.number;department,​ref_ac_columns_search=
 ``` javascript
 javascript:'active=true^web_service_access_only=false^sys_class_name=' + current.user_class
 ```
+##### Choices
+
+![Choices](images/users_refQual_04.png)
+
+##### Caller is readonly until a class is selected
+
+![None](images/users_refQual_00.png)
+
+##### Filter shows only the *user* class
+
+![User](images/users_refQual_01.png)
+
+##### Filter shows only the *contact* class
+
+![Contact](images/users_refQual_02.png)
+
+##### Filter shows only the *consumer user* class
+
+![Consumer user](images/users_refQual_03.png)
