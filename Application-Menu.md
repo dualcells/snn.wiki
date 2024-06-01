@@ -36,3 +36,7 @@ You've created a table or other type of object that you need/want to access quic
 ![Application module](images/appMenu_01.png)
 
 ![Application module](images/appMenu_02.png)
+
+**End result**
+
+![Application menu](images/appMenu_03.png)
