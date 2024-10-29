@@ -70,4 +70,32 @@ $body-bg: $cloud-Secondary !default;
     1. Add a logo file
     1. Select Related List > Knowledge Bases to include,
     1. Select Related List > Catalogs to include,
-    1. Select Related List > Taxonomy to include,
+    1. Select Related List > Taxonomy to include
+
+## Add a web font
+
+1. Find a font
+    1. Visit fonts.google.com,
+    1. Pick one > Get embed code,
+        1. Example: [https://fonts.googleapis.com/css2?family=Lobster&display=swap](https://fonts.googleapis.com/css2?family=Lobster&display=swap)
+1. Link font to a theme
+    1. Create a style sheet [Name, Source, CSS file URL]
+    1. Select Related List > CSS Includes
+    1. Add reference in a CSS variable for the theme
+
+### Font
+
+``` css
+h1,h2 {
+    font-family: 'Lobster', cursive;
+}
+```
+
+## Create a new page
+
+1. Open Service Portal > Service Portal Configuration
+1. Open the Designer
+1. Select a portal
+1. Select the **Add a new Page link**
+    1. Specify a title and ID then submit
+1. Add containers, rows, and columns to the page
