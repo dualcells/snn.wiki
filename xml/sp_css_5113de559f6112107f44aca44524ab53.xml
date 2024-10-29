@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<unload unload_date="2024-10-29 03:12:46">
+<sp_css action="INSERT_OR_UPDATE">
+<css>a {color: #2d80c3;}
+a:visited {color: #2d80c3;}
+a:hover {color: #ece5de;}</css>
+<name>cloud_links.css</name>
+<sys_class_name>sp_css</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2024-10-28 22:09:10</sys_created_on>
+<sys_id>5113de559f6112107f44aca44524ab53</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_name>cloud_links.css</sys_name>
+<sys_package display_value="Global" source="global">global</sys_package>
+<sys_policy/>
+<sys_scope display_value="Global">global</sys_scope>
+<sys_update_name>sp_css_5113de559f6112107f44aca44524ab53</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2024-10-28 22:09:10</sys_updated_on>
+<turn_off_scss_compilation>false</turn_off_scss_compilation>
+</sp_css>
+</unload>
